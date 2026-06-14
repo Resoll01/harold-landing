@@ -1,0 +1,1505 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+    <meta charset="utf-8" />
+    <title>Simon - 個人作品集</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content=" " />
+    <meta name="keywords" content="" />
+    <meta content="Themesdesign" name="author" />
+
+    <link rel="shortcut icon" href="images/favicon.ico">
+
+    <!-- Bootstrap css -->
+    <link rel="stylesheet" href="css/bootstrap.min.css" type="text/css" id="bootstrap-style" />
+
+    <!-- Material Icon Css -->
+    <link rel="stylesheet" href="css/materialdesignicons.min.css" type="text/css" />
+
+    <!-- Unicon Css -->
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/line.css" />
+
+    <!-- Slider Css -->
+    <link rel="stylesheet" href="css/tiny-slider.css" type="text/css" />
+
+    <!-- Custom Css -->
+    <link rel="stylesheet" href="css/style.min.css" type="text/css" />
+    <link rel="stylesheet" href="css/theme-orange.css" type="text/css" />
+    <link rel="stylesheet" href="css/scroll-effects.css" type="text/css" />
+
+
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#navbar" data-bs-offset="71">
+
+    <!--Navbar Start-->
+    <nav class="navbar navbar-expand-lg fixed-top sticky" id="navbar">
+        <div class="container-fluid custom-container">
+            <a class="navbar-brand logo simon-brand" href="index.html" aria-label="Simon">
+                <svg class="logo-dark simon-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 32" height="34" aria-hidden="true">
+                    <defs>
+                        <linearGradient id="simon-mark-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#7DD3FC"/>
+                            <stop offset="100%" stop-color="#38BDF8"/>
+                        </linearGradient>
+                    </defs>
+                    <rect x="5" y="3" width="22" height="22" rx="5.5" transform="rotate(45 16 14)" fill="url(#simon-mark-dark)"/>
+                    <path d="M16 8.5c-2.4 0-4 1.2-4 2.9s1.5 2.6 4.1 3.2c2.7.6 3.8 1.4 3.8 3.2 0 2-1.7 3.3-4.2 3.3-1.7 0-3.2-.6-4.2-1.6l1.3-1.8c.8.8 1.8 1.3 2.9 1.3 1.3 0 2-.6 2-1.4 0-.8-.6-1.2-2.8-1.7-2.6-.6-3.9-1.5-3.9-3.3 0-1.8 1.6-3.1 4-3.1 1.5 0 2.8.5 3.6 1.3l-1.2 1.9c-.7-.6-1.6-.9-2.6-.9z" fill="#1E3A5F"/>
+                    <circle cx="28" cy="25" r="2" fill="#38BDF8"/>
+                    <text x="38" y="22" font-family="Poppins, Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="0.12em" fill="#1E3A5F">SIMON</text>
+                    <rect x="38" y="25" width="20" height="2" rx="1" fill="#38BDF8" opacity="0.9"/>
+                </svg>
+                <svg class="logo-light simon-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 32" height="34" aria-hidden="true">
+                    <defs>
+                        <linearGradient id="simon-mark-light" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#7DD3FC"/>
+                            <stop offset="100%" stop-color="#38BDF8"/>
+                        </linearGradient>
+                    </defs>
+                    <rect x="5" y="3" width="22" height="22" rx="5.5" transform="rotate(45 16 14)" fill="url(#simon-mark-light)"/>
+                    <path d="M16 8.5c-2.4 0-4 1.2-4 2.9s1.5 2.6 4.1 3.2c2.7.6 3.8 1.4 3.8 3.2 0 2-1.7 3.3-4.2 3.3-1.7 0-3.2-.6-4.2-1.6l1.3-1.8c.8.8 1.8 1.3 2.9 1.3 1.3 0 2-.6 2-1.4 0-.8-.6-1.2-2.8-1.7-2.6-.6-3.9-1.5-3.9-3.3 0-1.8 1.6-3.1 4-3.1 1.5 0 2.8.5 3.6 1.3l-1.2 1.9c-.7-.6-1.6-.9-2.6-.9z" fill="#1E3A5F"/>
+                    <circle cx="28" cy="25" r="2" fill="#7DD3FC"/>
+                    <text x="38" y="22" font-family="Poppins, Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="0.12em" fill="#F8FCFF">SIMON</text>
+                    <rect x="38" y="25" width="20" height="2" rx="1" fill="#38BDF8"/>
+                </svg>
+            </a>
+
+            <button class="navbar-toggler me-3 order-2 ms-4" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-label="切換導覽">
+                <i class="mdi mdi-menu"></i>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarCollapse">
+                <ul class="navbar-nav ms-auto navbar-center">
+                    <li class="nav-item active">
+                        <a href="#home" class="nav-link active">首頁</a>
+                    </li>
+                    <li class="nav-item dropdown dropdown-hover">
+                        <a href="#service" class="nav-link ">服務</a>
+                    </li>
+                    <li class="nav-item dropdown dropdown-hover">
+                        <a href="#features" class="nav-link ">特色</a>
+                    </li>
+
+                    <li class="nav-item dropdown dropdown-hover">
+                        <a href="#user" class="nav-link ">用戶</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#pricing" class="nav-link">價格</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#faq" class="nav-link">常見問題</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#blog" class="nav-link">部落格</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#subscribe" class="nav-link">訂閱</a>
+                    </li>
+                </ul>
+                <!--end navbar-nav-->
+                <div class="ms-auto ps-2 ps-lg-0" >
+                    <a href="" class="btn btn-dark rounded-pill my-3 my-lg-0" data-bs-toggle="modal" data-bs-target="#exampleModal">登入</a>
+                </div>
+            </div>
+        </div>
+        <!--end container-->
+    </nav>
+    <!-- Navbar End -->
+
+
+
+    <!-- Modal -->
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered ">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLabel">註冊</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="關閉"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <form class="row g-3 needs-validation">
+                        <div class="col-md-6">
+                            <label for="validationCustom01" class="form-label">名字 <span
+                                    class="text-primary">*</span></label>
+                            <input type="text" class="form-control" id="validationCustom01" value="" required>
+                            <div class="valid-feedback">
+                                看起來不錯！
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="validationCustom02" class="form-label">電郵 <span
+                                    class="text-primary">*</span></label>
+                            <input type="email" class="form-control" id="validationCustom02" value="" required>
+                            <div class="valid-feedback">
+                                看起來不錯！
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="validationCustom03" class="form-label">主題 <span
+                                    class="text-primary">*</span></label>
+                            <input type="text" class="form-control" id="validationCustom03" required>
+                            <div class="invalid-feedback">
+                                請提供有效內容。
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="validationCustom05" class="form-label">密碼 <span
+                                    class="text-primary">*</span></label>
+                            <input type="password" class="form-control" id="validationCustom05" required>
+                            <div class="invalid-feedback">
+                                請提供有效密碼。
+                            </div>
+                        </div>
+                        <div class="col-lg-12">
+                            <label for="validationTextarea" class="form-label">留言<span
+                                    class="text-primary">*</span></label>
+                            <textarea class="form-control" id="validationTextarea" required></textarea>
+                            <div class="invalid-feedback">
+                                提交前請填寫完整。
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <button class="btn btn-primary" type="submit">提交表單</button>
+                        </div>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <!-- end modal -->
+
+
+    <!-- home section -->
+    <section class="home-6 position-relative overflow-hidden scroll-section" data-section-drag="0.14">
+        <div class="hero-dark scroll-section-inner">
+            <div class="hero-dark-glow" aria-hidden="true"></div>
+            <div class="container">
+                <div class="row hero-grid align-items-center g-4 g-xl-5">
+                    <!-- Left: headline + social -->
+                    <div class="col-lg-4 hero-col-left scroll-reveal">
+                        <div class="hero-headline">
+                            <p class="hero-eyebrow">我是</p>
+                            <h1 class="hero-name"><span class="hero-accent">Simon</span></h1>
+                            <p class="hero-eyebrow">我的專業</p>
+                            <h2 class="hero-role"><span class="hero-accent">戒賭社工</span></h2>
+                        </div>
+                        <div class="hero-social">
+                            <p class="hero-social-label">追蹤我：</p>
+                            <div class="hero-social-icons">
+                                <a href="" class="hero-social-link" aria-label="Facebook"><i class="mdi mdi-facebook"></i></a>
+                                <a href="" class="hero-social-link" aria-label="Twitter"><i class="mdi mdi-twitter"></i></a>
+                                <a href="" class="hero-social-link" aria-label="LinkedIn"><i class="mdi mdi-linkedin"></i></a>
+                                <a href="" class="hero-social-link" aria-label="Pinterest"><i class="mdi mdi-pinterest"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Center: portrait -->
+                    <div class="col-lg-4 hero-col-center scroll-reveal scroll-reveal-delay-1">
+                        <div class="hero-portrait-wrap">
+                            <div class="hero-portrait-circle" aria-hidden="true"></div>
+                            <svg class="hero-scribble hero-scribble-1" viewBox="0 0 120 80" aria-hidden="true">
+                                <path d="M8 42 C 28 8, 58 6, 92 28 S 108 62, 72 68" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                            </svg>
+                            <svg class="hero-scribble hero-scribble-2" viewBox="0 0 90 60" aria-hidden="true">
+                                <path d="M6 30 Q 30 4, 54 26 T 82 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                            </svg>
+                            <div class="hero-portrait-frame" data-parallax="-0.2" data-parallax-mode="scale">
+                                <img src="images/home/home-6/img-1.png" alt="個人形象照" class="img-fluid hero-portrait-img">
+                            </div>
+                            <a href="https://youtu.be/RewdeHlIu7s?si=W3xsOMMP0g70vCUi"
+                                class="hero-play-btn" target="_blank" rel="noopener noreferrer"
+                                aria-label="播放介紹影片">
+                                <i class="mdi mdi-play"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Right: bio, CTA, stats -->
+                    <div class="col-lg-4 hero-col-right scroll-reveal scroll-reveal-delay-2">
+                        <div class="hero-bio">
+                            <p>長久以來，讀者在瀏覽頁面時，往往會被排版設計所吸引，而忽略文字內容本身。</p>
+                            <p>精心設計的版面能讓資訊傳遞更加清晰有力。</p>
+                        </div>
+                        <div class="hero-actions">
+                            <a href="#contact" class="btn btn-primary hero-cta-btn">Contact Me</a>
+                            <a href="#" class="hero-cv-link">
+                                <i class="mdi mdi-download-outline"></i>
+                                Download my CV
+                            </a>
+                        </div>
+                        <div class="hero-stats">
+                            <div class="hero-stat">
+                                <span class="hero-stat-value">800<span class="hero-stat-plus">+</span></span>
+                                <span class="hero-stat-label">滿意客戶</span>
+                            </div>
+                            <div class="hero-stat">
+                                <span class="hero-stat-value">200<span class="hero-stat-plus">+</span></span>
+                                <span class="hero-stat-label">學校講座</span>
+                            </div>
+                            <div class="hero-stat">
+                                <span class="hero-stat-value">2<span class="hero-stat-unit">年</span></span>
+                                <span class="hero-stat-label">戒賭輔導經驗</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end home section -->
+
+
+
+
+    <!-- about-me section -->
+    <section class="section about-me scroll-section" data-section-drag="0.1">
+        <!-- container -->
+        <div class="container position-relative scroll-section-inner">
+            <div class="about-box">
+                <div class="row">
+                    <div class="col-lg-6 position-relative">
+                        <div class="image-round" data-parallax="0.08"></div>
+                        <div class="about-image p-4 pb-0" data-parallax="-0.16">
+                            <img src="images/about-home-2.png" alt="" class="img-fluid">
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="about-item p-5 scroll-reveal">
+                            <h2 class="display-5 fw-semibold">關於我</h2>
+                            <p class="text-muted fs-14">我是一位熱衷於創意與技術結合的設計師，專注於打造兼具美感與實用性的數位體驗。從概念發想到最終落地，我始終以用戶為中心，追求每一個細節的完美。</p>
+
+                            <ul class="nav nav-pills mb-3 mt-4 pt-2" id="pills-tab" role="tablist">
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link active" id="pills-home-tab" data-bs-toggle="pill"
+                                        data-bs-target="#pills-home" type="button" role="tab" aria-controls="pills-home"
+                                        aria-selected="true">技能</button>
+                                </li>
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link" id="pills-profile-tab" data-bs-toggle="pill"
+                                        data-bs-target="#pills-profile" type="button" role="tab"
+                                        aria-controls="pills-profile" aria-selected="false">經驗</button>
+                                </li>
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link" id="pills-contact-tab" data-bs-toggle="pill"
+                                        data-bs-target="#pills-contact" type="button" role="tab"
+                                        aria-controls="pills-contact" aria-selected="false">學歷</button>
+                                </li>
+                            </ul>
+                            <div class="tab-content" id="pills-tabContent">
+                                <div class="tab-pane fade show active" id="pills-home" role="tabpanel"
+                                    aria-labelledby="pills-home-tab">
+
+                                    <div class="skill-item mt-4 pt-2">
+                                        <div class="d-flex justify-content-between">
+                                            <h6>小組帶領</h6>
+                                            <h6>65%</h6>
+                                        </div>
+                                        <div class="progress" style="height: 5px;">
+                                            <div class="progress-bar" role="progressbar" aria-valuenow="65"
+                                                aria-valuemin="0" aria-valuemax="100" style="width: 65%;"></div>
+                                        </div>
+                                    </div>
+
+                                    <div class="skill-item mt-4 pt-2">
+                                        <div class="d-flex justify-content-between">
+                                            <h6>輔導</h6>
+                                            <h6>95%</h6>
+                                        </div>
+                                        <div class="progress" style="height: 5px;">
+                                            <div class="progress-bar bg-warning" role="progressbar" aria-valuenow="95"
+                                                aria-valuemin="0" aria-valuemax="100" style="width: 95%;"></div>
+                                        </div>
+                                    </div>
+
+                                    <div class="skill-item mt-4 pt-2">
+                                        <div class="d-flex justify-content-between">
+                                            <h6>AI</h6>
+                                            <h6>80%</h6>
+                                        </div>
+                                        <div class="progress" style="height: 5px;">
+                                            <div class="progress-bar bg-warning" role="progressbar" aria-valuenow="80"
+                                                aria-valuemin="0" aria-valuemax="100" style="width: 80%;"></div>
+                                        </div>
+                                    </div>
+
+                                </div>
+                                <div class="tab-pane fade" id="pills-profile" role="tabpanel"
+                                    aria-labelledby="pills-profile-tab">
+
+                                    <div class="experience">
+                                        <div class="row position-relative">
+                                            <div class="col-2">
+                                                <div class="border-left"></div>
+                                            </div>
+                                            <div class="col-10">
+                                                <div class="mt-4 pt-2">
+                                                    <h5>開發者</h5>
+                                                    <p class="text-muted fs-15">2000-2004（4 年經驗）</p>
+                                                    <p class="text-muted fs-15">在這段期間，我主導多個網頁與應用專案，從需求分析到上線部署，累積了豐富的跨領域協作經驗。</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                </div>
+                                <div class="tab-pane fade" id="pills-contact" role="tabpanel"
+                                    aria-labelledby="pills-contact-tab">
+                                    <div class="experience">
+                                        <div class="row position-relative">
+                                            <div class="col-2">
+                                                <div class="border-left"></div>
+                                            </div>
+                                            <div class="col-10">
+                                                <div class="mt-4 pt-2">
+                                                    <h5>Master of Social Work, The University of Hong Kong</h5>
+                                                    <p class="text-muted fs-15 mb-0">1996-1998（3 年）</p>
+                                                    <p class="text-muted fs-15 mb-0">系統性學習電腦應用基礎，奠定紮實的技術根基。</p>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="row position-relative">
+                                            <div class="col-2">
+                                                <div class="border-left"></div>
+                                            </div>
+                                            <div class="col-10">
+                                                <div class="mt-4 pt-2">
+                                                    <h5>Master of Arts in Applied Social Sciences, City University of Hong Kong</h5>
+                                                    <p class="text-muted fs-15 mb-0">1999-2000（2 年）</p>
+                                                    <p class="text-muted fs-15">Award: The Department of Social and Behavioural Sciences Outstanding Students Prizes 2019-20</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+        <!-- end container -->
+    </section>
+    <!-- end about-me -->
+
+
+    <!-- start service -->
+    <section class="section service ">
+        <!-- start container -->
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-6">
+                    <div class="text-center mb-5">
+                        <h6 class="mb-0 text-muted fs-15">我們提供</h6>
+                        <h2>實惠服務</h2>
+                        <p class="para-width text-muted mb-0 fs-15">有限公司是最受歡迎的企業合作形式，有限責任制度更是現代商業環境中最穩健的選擇。</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-4">
+                    <div class="info-item box-shadow mt-4 pt-2">
+                        <div class="p-4">
+                            <div class="research avatar-sm bg-soft-purple text-center">
+                                <i class="mdi mdi-cached fs-24 text-purple"></i>
+                            </div>
+                            <h6 class="mt-4">研究與分析</h6>
+                            <p class="text-muted fs-15">我們運用客製化應用程式，為客戶打造專屬的測試與分析方案，確保每個專案都能精準達標。</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="info-item box-shadow mt-4 pt-2">
+                        <div class="p-4">
+                            <div class="research avatar-sm bg-soft-danger text-center">
+                                <i class="mdi mdi-comment-plus-outline fs-24 text-danger"></i>
+                            </div>
+                            <h6 class="mt-4">網頁開發</h6>
+                            <p class="text-muted fs-15">我們運用客製化應用程式，為客戶打造專屬的測試與分析方案，確保每個專案都能精準達標。</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="info-item box-shadow mt-4 pt-2">
+                        <div class="p-4">
+                            <div class="research avatar-sm bg-soft-warning text-center">
+                                <i class="mdi mdi-layers fs-24 text-warning"></i>
+                            </div>
+                            <h6 class="mt-4">網路管理</h6>
+                            <p class="text-muted fs-15 ">我們運用客製化應用程式，為客戶打造專屬的測試與分析方案，確保每個專案都能精準達標。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-4">
+                    <div class="info-item box-shadow mt-4 pt-2">
+                        <div class="p-4">
+                            <div class="research avatar-sm bg-soft-blue text-center">
+                                <i class="mdi mdi-inbox-arrow-up fs-24 text-blue"></i>
+                            </div>
+                            <h6 class="mt-4">UI/UX 開發</h6>
+                            <p class="text-muted fs-15">我們運用客製化應用程式，為客戶打造專屬的測試與分析方案，確保每個專案都能精準達標。</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="info-item box-shadow mt-4 pt-2">
+                        <div class="p-4">
+                            <div class="research avatar-sm bg-soft-primary text-center">
+                                <i class="mdi mdi-chart-line fs-24 text-primary"></i>
+                            </div>
+                            <h6 class="mt-4">行動應用開發</h6>
+                            <p class="text-muted fs-15">我們運用客製化應用程式，為客戶打造專屬的測試與分析方案，確保每個專案都能精準達標。</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="info-item box-shadow mt-4 pt-2">
+                        <div class="p-4">
+                            <div class="research avatar-sm bg-soft-pink text-center">
+                                <i class="mdi mdi-email-open fs-24 text-pink"></i>
+                            </div>
+                            <h6 class="mt-4">網路管理</h6>
+                            <p class="text-muted fs-15">我們運用客製化應用程式，為客戶打造專屬的測試與分析方案，確保每個專案都能精準達標。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <!-- end container -->
+    </section>
+    <!-- end service -->
+
+
+
+    <!-- start counter -->
+    <section class="section counter scroll-section" data-section-drag="0.08">
+        <!-- start container -->
+        <div class="container scroll-section-inner">
+            <div class="row justify-content-center">
+                <div class="col-lg-6">
+                    <div class="text-center mb-4 scroll-reveal">
+                        <h6 class="mb-0 text-muted fs-15">數據</h6>
+                        <h2>我們的成就</h2>
+                        <p class="para-width text-muted mb-0 fs-15">有限公司是最受歡迎的企業合作形式，有限責任制度更是現代商業環境中最穩健的選擇。</p>
+                    </div>
+                </div>
+            </div>
+            <!-- end row -->
+
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mt-4 pt-2">
+                    <div class="counter-item scroll-reveal scroll-reveal-delay-1">
+                        <div class="counter-icon text-center" data-parallax="0.06">
+                            <img src="images/counter/heart.png" alt="" class="img-fluid">
+                        </div>
+                        <div class="counter-velue text-center mt-3">
+                            <h2 class="counter_value fw-bold d-inline-block mb-0" data-bs-target="800">0</h2><span class="h2"> +</span>
+                        </div>
+                        <div class="text-center">
+                            <p class="text-muted fw-semibold fs-15">滿意客戶</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mt-4 pt-2">
+                    <div class="counter-item scroll-reveal scroll-reveal-delay-2">
+                        <div class="counter-icon text-center" data-parallax="0.08">
+                            <img src="images/counter/blueprint.png" alt="" class="img-fluid">
+                        </div>
+                        <div class="counter-velue text-center mt-3">
+                            <h2 class="counter_value fw-bold d-inline-block mb-0" data-bs-target="200">0</h2><span class="h2"> +</span>
+                        </div>
+                        <div class="text-center">
+                            <p class="text-muted fw-semibold fs-15">學校講座</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mt-4 pt-2">
+                    <div class="counter-item scroll-reveal scroll-reveal-delay-3">
+                        <div class="counter-icon text-center" data-parallax="0.1">
+                            <img src="images/counter/star.png" alt="" class="img-fluid">
+                        </div>
+                        <div class="counter-velue text-center mt-3">
+                            <h2 class="counter_value fw-bold d-inline-block mb-0" data-bs-target="1000">0</h2><span class="h2"> +</span>
+                        </div>
+                        <div class="text-center">
+                            <p class="text-muted fw-semibold fs-15">客戶評價</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mt-4 pt-2">
+                    <div class="counter-item scroll-reveal scroll-reveal-delay-4">
+                        <div class="counter-icon text-center" data-parallax="0.12">
+                            <img src="images/counter/idea.png" alt="" class="img-fluid">
+                        </div>
+                        <div class="counter-velue text-center mt-3">
+                            <h2 class="counter_value fw-bold d-inline-block mb-0" data-bs-target="2">0</h2><span
+                                class="h2">年</span>
+                        </div>
+                        <div class="text-center">
+                            <p class="text-muted fw-semibold fs-15">戒賭輔導經驗</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- end container -->
+    </section>
+    <!-- end counter -->
+
+
+
+   
+    <!-- start my-work -->
+    <section class="section my-work scroll-section" id="work" data-section-drag="0.11">
+        <!-- start container -->
+        <div class="container scroll-section-inner">
+            <div class="row">
+                <div class="d-flex align-items-center">
+                    <div class="left-text scroll-reveal">
+                        <h2 class="mb-0">最新作品</h2>
+                        <p class="fs-15 text-muted">數位體驗的完美方案</p>
+                    </div>
+                    <div class="right-text ms-auto scroll-reveal scroll-reveal-delay-1">
+                        <a href="" class="text-primary border-2 border-primary border-bottom">更多作品 <img
+                                src="images/home/right-arrow-primary.png" alt="" class="img-fluid mb-1 ms-2"></a>
+                    </div>
+                </div>
+            </div>
+            <!-- end row -->
+
+            <div class="row mt-4 pt-2">
+                <div class="col-lg-12 scroll-reveal scroll-reveal-delay-2">
+                    <div class="work-video-embed ratio ratio-16x9" data-parallax="-0.12" data-parallax-mode="scale">
+                        <iframe src="https://www.youtube.com/embed/RewdeHlIu7s"
+                            title="YouTube video player"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="work-slider scroll-reveal scroll-reveal-delay-3" id="work-slider" data-lenis-prevent>
+                        <div class="item">
+                            <div class="work-image position-relative">
+                                <a href="">
+                                    <img src="images/work/img-1.png" alt="" class="img-fluid">
+                                    <div class="image-title mt-5 ms-5">
+                                        <h4 class="mb-0">網頁設計</h4>
+                                        <p>電子商務</p>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- slider item -->
+                        <div class="item">
+                            <div class="work-image">
+                                <a href="">
+                                    <img src="images/work/img-2.png" alt="" class="img-fluid">
+                                    <div class="image-title mt-5 ms-5">
+                                        <h4 class="mb-0">NFT 網頁設計</h4>
+                                        <p>NFT 市集</p>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- slider item -->
+                        <div class="item">
+                            <div class="work-image">
+                                <a href="">
+                                    <img src="images/work/img-3.png" alt="" class="img-fluid">
+                                    <div class="image-title mt-5 ms-5 text-white">
+                                        <h4 class="mb-0">應用設計</h4>
+                                        <p class="text-white-50">行動應用 </p>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- slider item -->
+                        <div class="item">
+                            <div class="work-image">
+                                <a href="">
+                                    <img src="images/work/img-4.png" alt="" class="img-fluid">
+                                    <div class="image-title mt-5 ms-5 text-white">
+                                        <h4 class="mb-0">網頁設計</h4>
+                                        <p class="text-white-50">電子商務</p>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <!-- end container -->
+    </section>
+    <!-- end my-work -->
+
+
+    <!-- start pricing -->
+    <section class="section pricing">
+
+        <!-- start container -->
+        <div class="container">
+
+            <div class="shape-1">
+                <img src="images/testi/shape.png" alt="" class="img-fluid">
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-6">
+                    <div class="text-center mb-4">
+                        <h6 class="mb-0 text-muted fs-15">價格方案</h6>
+                        <h2>選擇您的方案</h2>
+                        <p class="para-width text-muted mb-0 fs-15">有限公司是最受歡迎的企業合作形式，有限責任制度更是現代商業環境中最穩健的選擇。</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-12">
+                    <ul class="nav nav-pills mb-3 justify-content-center align-items-end mt-4 pt-2" id="pills-tab"
+                        role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active" id="pills-basic-tab" data-bs-toggle="pill"
+                                data-bs-target="#pills-basic" type="button" role="tab" aria-controls="pills-basic"
+                                aria-selected="true">
+                                <div class="nav-icon">
+                                    <i class="mdi mdi-account fs-24"></i>
+                                </div>
+                                <h6 class="fs-15 mb-0">個人版</h6>
+                                <p class="fs-14 text-muted mb-0">適合每月專案</p>
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="pills-professional-tab" data-bs-toggle="pill"
+                                data-bs-target="#pills-professional" type="button" role="tab"
+                                aria-controls="pills-professional" aria-selected="false">
+                                <div class="nav-icon">
+                                    <i class="mdi mdi-wallet-travel fs-24"></i>
+                                </div>
+                                <h6 class="fs-15 mb-0">專業版</h6>
+                                <p class="fs-14 text-muted mb-0">適合年度專案</p>
+                            </button>
+                        </li>
+                    </ul>
+                    <div class="tab-content" id="pills-tabContent">
+                        <div class="tab-pane fade show active" id="pills-basic" role="tabpanel"
+                            aria-labelledby="pills-basic-tab">
+                            <div class="row">
+                                <div class="col-lg-4">
+                                    <div class="pricing-item ">
+                                        <div class="top-bar p-4 pb-3">
+                                            <div class="d-flex align-items-center">
+                                                <div class="price-icon text-primary">
+                                                    <i class="mdi mdi-airballoon fs-32"></i>
+                                                </div>
+                                                <div class="price-title ms-3">
+                                                    <h6 class="mb-0">基礎方案</h6>
+                                                </div>
+                                            </div>
+
+                                            <div class="price-tag">
+                                                <h2 class="text-dark mb-0 fs-40"><sup
+                                                        class="fs-22 fw-semibold">$</sup>09<sup
+                                                        class="fs-16 fw-semibold"> /月</sup></h2>
+                                            </div>
+                                        </div>
+                                        <div class="bottom-bar p-4 pt-3">
+                                            <ul class="list-unstyled ">
+                                                <li><i class="mdi mdi-check fs-20 align-middle me-2 text-primary"></i>2 個應用與專案</li>
+                                                <li class="mt-2"><i
+                                                        class="mdi mdi-check fs-20 align-middle me-2 text-primary"></i>400 GB 儲存空間</li>
+                                                <li class="mt-2"><i
+                                                        class="mdi mdi-check fs-20 align-middle me-2 text-primary"></i>免費自訂網域
+                                                </li>
+                                                <li class="mt-2"><i
+                                                        class="mdi mdi-check fs-20 align-middle me-2 text-primary"></i>即時客服
+                                                </li>
+                                                <li class="mt-2"><i
+                                                        class="mdi mdi-check fs-20 align-middle me-2 text-primary"></i>無交易手續費
+                                                </li>
+                                                <li class="mt-2"><i
+                                                        class="mdi mdi-check fs-20 align-middle me-2 text-primary"></i>無限儲存空間
+                                                </li>
+
+                                            </ul>
+
+                                            <div class="pricing-button">
+                                                <a href="" class="btn btn-primary w-100 mt-3 box-shadow"><i
+                                                        class="mdi mdi-check-all me-2"></i>選擇方案</a>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-4">
+                                    <div class="pricing-item active-border">
+                                        <div class="top-bar p-4 pb-3">
+                                            <div class="d-flex align-items-center">
+                                                <div class="price-icon text-primary">
+                                                    <i class="mdi mdi-airplane fs-32"></i>
+                                                </div>
+                                                <div class="price-title ms-3">
+                                                    <h6 class="mb-0">新創方案</h6>
+                                                </div>
+                                            </div>
+
+                                            <div class="price-tag">
+                                                <h2 class="text-dark mb-0 fs-40"><sup
+                                                        class="fs-22 fw-semibold">$</sup>49<sup
+                                                        class="fs-16 fw-semibold"> /月</sup></h2>
+                                            </div>
+                                        </div>
+                                        <div class="bottom-bar p-4 pt-3">
+                                            <ul class="list-unstyled ">
+                                                <li><i class="mdi mdi-check fs-20 align-middle me-2 text-primary"></i>2 個應用與專案</li>
+                                                <li class="mt-2"><i
+                                                        class="mdi mdi-check fs-20 align-middle me-2 text-primary"></i>400 GB 儲存空間</li>
+                                                <li class="mt-2"><i
+                                                        class="mdi mdi-check fs-20 align-middle me-2 text-primary"></i>免費自訂網域
+                                                </li>
+                                                <li class="mt-2"><i
+                                                        class="mdi mdi-check fs-20 align-middle me-2 text-primary"></i>即時客服
+                                                </li>
+                                                <li class="mt-2"><i
+                                                        class="mdi mdi-check fs-20 align-middle me-2 text-primary"></i>無交易手續費
+                                                </li>
+                                                <li class="mt-2"><i
+                                                        class="mdi mdi-check fs-20 align-middle me-2 text-primary"></i>無限儲存空間
+                                                </li>
+                                            </ul>
+
+                                            <div class="pricing-button">
+                                                <a href="" class="btn btn-dark w-100 mt-3 text-white"><i
+                                                        class="mdi mdi-check-all me-2"></i>選擇方案</a>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-4">
+                                    <div class="pricing-item ">
+                                        <div class="top-bar p-4 pb-3">
+                                            <div class="d-flex align-items-center">
+                                                <div class="price-icon text-primary">
+                                                    <i class="mdi mdi-rocket fs-32"></i>
+                                                </div>
+                                                <div class="price-title ms-3">
+                                                    <h6 class="mb-0">企業方案</h6>
+                                                </div>
+                                            </div>
+
+                                            <div class="price-tag">
+                                                <h2 class="text-dark mb-0 fs-40"><sup
+                                                        class="fs-22 fw-semibold">$</sup>99<sup
+                                                        class="fs-16 fw-semibold"> /月</sup></h2>
+                                            </div>
+                                        </div>
+                                        <div class="bottom-bar p-4 pt-3">
+                                            <ul class="list-unstyled ">
+                                                <li><i class="mdi mdi-check fs-20 align-middle me-2 text-primary"></i>2 個應用與專案</li>
+                                                <li class="mt-2"><i
+                                                        class="mdi mdi-check fs-20 align-middle me-2 text-primary"></i>400 GB 儲存空間</li>
+                                                <li class="mt-2"><i
+                                                        class="mdi mdi-check fs-20 align-middle me-2 text-primary"></i>免費自訂網域
+                                                </li>
+                                                <li class="mt-2"><i
+                                                        class="mdi mdi-check fs-20 align-middle me-2 text-primary"></i>即時客服
+                                                </li>
+                                                <li class="mt-2"><i
+                                                        class="mdi mdi-check fs-20 align-middle me-2 text-primary"></i>無交易手續費
+                                                </li>
+                                                <li class="mt-2"><i
+                                                        class="mdi mdi-check fs-20 align-middle me-2 text-primary"></i>無限儲存空間
+                                                </li>
+
+                                            </ul>
+
+                                            <div class="pricing-button">
+                                                <a href="" class="btn btn-primary w-100 mt-3 box-shadow"><i
+                                                        class="mdi mdi-check-all me-2"></i>選擇方案</a>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tab-pane fade" id="pills-professional" role="tabpanel"
+                            aria-labelledby="pills-professional-tab">
+                            <div class="row">
+                                <div class="col-lg-4">
+                                    <div class="pricing-item  active-border">
+                                        <div class="top-bar p-4 pb-3">
+                                            <div class="d-flex align-items-center">
+                                                <div class="price-icon text-primary">
+                                                    <i class="mdi mdi-airballoon fs-32"></i>
+                                                </div>
+                                                <div class="price-title ms-3">
+                                                    <h6 class="mb-0">基礎方案</h6>
+                                                </div>
+                                            </div>
+
+                                            <div class="price-tag">
+                                                <h2 class="text-dark mb-0 fs-40"><sup
+                                                        class="fs-22 fw-semibold">$</sup>199<sup
+                                                        class="fs-16 fw-semibold"> /年</sup></h2>
+                                            </div>
+                                        </div>
+                                        <div class="bottom-bar p-4 pt-3">
+                                            <ul class="list-unstyled ">
+                                                <li><i class="mdi mdi-check fs-20 align-middle me-2 text-primary"></i>2 個應用與專案</li>
+                                                <li class="mt-2"><i
+                                                        class="mdi mdi-check fs-20 align-middle me-2 text-primary"></i>400 GB 儲存空間</li>
+                                                <li class="mt-2"><i
+                                                        class="mdi mdi-check fs-20 align-middle me-2 text-primary"></i>免費自訂網域
+                                                </li>
+                                                <li class="mt-2"><i
+                                                        class="mdi mdi-check fs-20 align-middle me-2 text-primary"></i>即時客服
+                                                </li>
+                                                <li class="mt-2"><i
+                                                        class="mdi mdi-check fs-20 align-middle me-2 text-primary"></i>無交易手續費
+                                                </li>
+                                                <li class="mt-2"><i
+                                                        class="mdi mdi-check fs-20 align-middle me-2 text-primary"></i>無限儲存空間
+                                                </li>
+
+                                            </ul>
+
+                                            <div class="pricing-button">
+                                                <a href="" class="btn btn-dark w-100 mt-3 box-shadow text-white"><i
+                                                        class="mdi mdi-check-all me-2"></i>選擇方案</a>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-4">
+                                    <div class="pricing-item">
+                                        <div class="top-bar p-4 pb-3">
+                                            <div class="d-flex align-items-center">
+                                                <div class="price-icon text-primary">
+                                                    <i class="mdi mdi-airplane fs-32"></i>
+                                                </div>
+                                                <div class="price-title ms-3">
+                                                    <h6 class="mb-0">基礎方案</h6>
+                                                </div>
+                                            </div>
+
+                                            <div class="price-tag">
+                                                <h2 class="text-dark mb-0 fs-40"><sup
+                                                        class="fs-22 fw-semibold">$</sup>249<sup
+                                                        class="fs-16 fw-semibold"> /年</sup></h2>
+                                            </div>
+                                        </div>
+                                        <div class="bottom-bar p-4 pt-3">
+                                            <ul class="list-unstyled ">
+                                                <li><i class="mdi mdi-check fs-20 align-middle me-2 text-primary"></i>2 個應用與專案</li>
+                                                <li class="mt-2"><i
+                                                        class="mdi mdi-check fs-20 align-middle me-2 text-primary"></i>400 GB 儲存空間</li>
+                                                <li class="mt-2"><i
+                                                        class="mdi mdi-check fs-20 align-middle me-2 text-primary"></i>免費自訂網域
+                                                </li>
+                                                <li class="mt-2"><i
+                                                        class="mdi mdi-check fs-20 align-middle me-2 text-primary"></i>即時客服
+                                                </li>
+                                                <li class="mt-2"><i
+                                                        class="mdi mdi-check fs-20 align-middle me-2 text-primary"></i>無交易手續費
+                                                </li>
+                                                <li class="mt-2"><i
+                                                        class="mdi mdi-check fs-20 align-middle me-2 text-primary"></i>無限儲存空間
+                                                </li>
+                                            </ul>
+
+                                            <div class="pricing-button">
+                                                <a href="" class="btn btn-primary w-100 mt-3"><i
+                                                        class="mdi mdi-check-all me-2"></i>選擇方案</a>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-4">
+                                    <div class="pricing-item ">
+                                        <div class="top-bar p-4 pb-3">
+                                            <div class="d-flex align-items-center">
+                                                <div class="price-icon text-primary">
+                                                    <i class="mdi mdi-rocket fs-32"></i>
+                                                </div>
+                                                <div class="price-title ms-3">
+                                                    <h6 class="mb-0">基礎方案</h6>
+                                                </div>
+                                            </div>
+
+                                            <div class="price-tag">
+                                                <h2 class="text-dark mb-0 fs-40"><sup
+                                                        class="fs-22 fw-semibold">$</sup>299<sup
+                                                        class="fs-16 fw-semibold"> /年</sup></h2>
+                                            </div>
+                                        </div>
+                                        <div class="bottom-bar p-4 pt-3">
+                                            <ul class="list-unstyled ">
+                                                <li><i class="mdi mdi-check fs-20 align-middle me-2 text-primary"></i>2 個應用與專案</li>
+                                                <li class="mt-2"><i
+                                                        class="mdi mdi-check fs-20 align-middle me-2 text-primary"></i>400 GB 儲存空間</li>
+                                                <li class="mt-2"><i
+                                                        class="mdi mdi-check fs-20 align-middle me-2 text-primary"></i>免費自訂網域
+                                                </li>
+                                                <li class="mt-2"><i
+                                                        class="mdi mdi-check fs-20 align-middle me-2 text-primary"></i>即時客服
+                                                </li>
+                                                <li class="mt-2"><i
+                                                        class="mdi mdi-check fs-20 align-middle me-2 text-primary"></i>無交易手續費
+                                                </li>
+                                                <li class="mt-2"><i
+                                                        class="mdi mdi-check fs-20 align-middle me-2 text-primary"></i>無限儲存空間
+                                                </li>
+
+                                            </ul>
+
+                                            <div class="pricing-button">
+                                                <a href="" class="btn btn-primary w-100 mt-3 box-shadow"><i
+                                                        class="mdi mdi-check-all me-2"></i>選擇方案</a>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <!-- end row -->
+        </div>
+        <!-- end container -->
+
+        <div class="shape-2">
+            <img src="images/testi/shape-2.png" alt="" class="img-fluid">
+        </div>
+
+        <div class="shape-3 ">
+            <img src="images/testi/shape-3.png" alt="" class="img-fluid">
+        </div>
+
+    </section>
+    <!-- end pricing -->
+
+
+    <!-- start testimonial -->
+    <section class="section testimonial">
+        <div class="shape-1">
+            <img src="images/testi/shape.png" alt="" class="img-fluid">
+        </div>
+        <!-- start container -->
+        <div class="container">
+            <div class="row align-items-start g-4 g-lg-5">
+                <!-- Left column: heading, intro, image, CTA -->
+                <div class="col-lg-5 scroll-reveal">
+                    <p class="testimonial-eyebrow mb-3">客戶見證</p>
+                    <h2 class="testimonial-title mb-4">
+                        <span class="testimonial-title-main">大家</span>
+                        <span class="testimonial-title-accent">怎麼說</span>
+                    </h2>
+                    <p class="testimonial-intro text-muted fs-15 mb-4">有限公司是最受歡迎的企業合作形式，有限責任制度更是現代商業環境中最穩健的選擇。</p>
+
+                    <div class="testimonial-image-wrap" data-parallax="0.06">
+                        <img src="images/about-home-2.png" alt="客戶見證" class="img-fluid testimonial-feature-image">
+                    </div>
+
+                    <div class="testimonial-cta mt-4 pt-2">
+                        <p class="testimonial-cta-text mb-3 mb-md-4">還有疑問？</p>
+                        <a href="#contact" class="btn btn-primary testimonial-contact-btn">
+                            聯絡我們
+                            <span class="testimonial-contact-icon" aria-hidden="true">
+                                <i class="mdi mdi-arrow-right"></i>
+                            </span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right column: testimonial accordion -->
+                <div class="col-lg-7 scroll-reveal scroll-reveal-delay-1">
+                    <div class="accordion testimonial-accordion" id="testimonialAccordion">
+                        <div class="accordion-item testimonial-accordion-item">
+                            <h3 class="accordion-header" id="testimonialHeading01">
+                                <button class="accordion-button testimonial-accordion-btn" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#testimonialCollapse01"
+                                    aria-expanded="true" aria-controls="testimonialCollapse01">
+                                    <span class="testimonial-number">01</span>
+                                    <span class="testimonial-question">點樣先知自己係咪真係有『賭博失調』，定只係玩下、間中賭多咗？</span>
+                                    <span class="testimonial-toggle" aria-hidden="true"></span>
+                                </button>
+                            </h3>
+                            <div id="testimonialCollapse01" class="accordion-collapse collapse show"
+                                aria-labelledby="testimonialHeading01" data-bs-parent="#testimonialAccordion">
+                                <div class="accordion-body testimonial-accordion-body">
+                                    <div class="testimonial-card">
+                                        <img src="images/team/img1.png" alt="陳雅婷" class="testimonial-avatar">
+                                        <blockquote class="testimonial-quote mb-0">「團隊專業且高效，從設計到開發全程無縫銜接，成果遠超預期。」</blockquote>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item testimonial-accordion-item">
+                            <h3 class="accordion-header" id="testimonialHeading02">
+                                <button class="accordion-button testimonial-accordion-btn collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#testimonialCollapse02"
+                                    aria-expanded="false" aria-controls="testimonialCollapse02">
+                                    <span class="testimonial-number">02</span>
+                                    <span class="testimonial-question">我其實好想戒，但成日失敗，係咪因為我冇意志力？戒賭有冇有效方法？</span>
+                                    <span class="testimonial-toggle" aria-hidden="true"></span>
+                                </button>
+                            </h3>
+                            <div id="testimonialCollapse02" class="accordion-collapse collapse"
+                                aria-labelledby="testimonialHeading02" data-bs-parent="#testimonialAccordion">
+                                <div class="accordion-body testimonial-accordion-body">
+                                    <div class="testimonial-card">
+                                        <img src="images/team/img2.png" alt="陳雅婷" class="testimonial-avatar">
+                                        <blockquote class="testimonial-quote mb-0">「團隊專業且高效，從設計到開發全程無縫銜接，成果遠超預期。」</blockquote>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item testimonial-accordion-item">
+                            <h3 class="accordion-header" id="testimonialHeading03">
+                                <button class="accordion-button testimonial-accordion-btn collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#testimonialCollapse03"
+                                    aria-expanded="false" aria-controls="testimonialCollapse03">
+                                    <span class="testimonial-number">03</span>
+                                    <span class="testimonial-question">我依家賭到有債務、同屋企人關係好差，戒賭同處理債務應該點樣開始？</span>
+                                    <span class="testimonial-toggle" aria-hidden="true"></span>
+                                </button>
+                            </h3>
+                            <div id="testimonialCollapse03" class="accordion-collapse collapse"
+                                aria-labelledby="testimonialHeading03" data-bs-parent="#testimonialAccordion">
+                                <div class="accordion-body testimonial-accordion-body">
+                                    <div class="testimonial-card">
+                                        <img src="images/team/img3.png" alt="陳雅婷" class="testimonial-avatar">
+                                        <blockquote class="testimonial-quote mb-0">「團隊專業且高效，從設計到開發全程無縫銜接，成果遠超預期。」</blockquote>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item testimonial-accordion-item">
+                            <h3 class="accordion-header" id="testimonialHeading04">
+                                <button class="accordion-button testimonial-accordion-btn collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#testimonialCollapse04"
+                                    aria-expanded="false" aria-controls="testimonialCollapse04">
+                                    <span class="testimonial-number">04</span>
+                                    <span class="testimonial-question">如果我真係想戒，有咩專業支援可以搵？會唔會好 shame、好麻煩？</span>
+                                    <span class="testimonial-toggle" aria-hidden="true"></span>
+                                </button>
+                            </h3>
+                            <div id="testimonialCollapse04" class="accordion-collapse collapse"
+                                aria-labelledby="testimonialHeading04" data-bs-parent="#testimonialAccordion">
+                                <div class="accordion-body testimonial-accordion-body">
+                                    <div class="testimonial-card">
+                                        <img src="images/team/img4.png" alt="陳雅婷" class="testimonial-avatar">
+                                        <blockquote class="testimonial-quote mb-0">「團隊專業且高效，從設計到開發全程無縫銜接，成果遠超預期。」</blockquote>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item testimonial-accordion-item">
+                            <h3 class="accordion-header" id="testimonialHeading05">
+                                <button class="accordion-button testimonial-accordion-btn collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#testimonialCollapse05"
+                                    aria-expanded="false" aria-controls="testimonialCollapse05">
+                                    <span class="testimonial-number">05</span>
+                                    <span class="testimonial-question">你提供的服務收費是…？</span>
+                                    <span class="testimonial-toggle" aria-hidden="true"></span>
+                                </button>
+                            </h3>
+                            <div id="testimonialCollapse05" class="accordion-collapse collapse"
+                                aria-labelledby="testimonialHeading05" data-bs-parent="#testimonialAccordion">
+                                <div class="accordion-body testimonial-accordion-body">
+                                    <div class="testimonial-card">
+                                        <img src="images/team/img5.png" alt="陳雅婷" class="testimonial-avatar">
+                                        <blockquote class="testimonial-quote mb-0">「團隊專業且高效，從設計到開發全程無縫銜接，成果遠超預期。」</blockquote>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="shape-2">
+            <img src="images/testi/shape-2.png" alt="" class="img-fluid">
+        </div>
+
+        <div class="shape-3">
+            <img src="images/testi/shape-3.png" alt="" class="img-fluid">
+        </div>
+        <!-- end container -->
+    </section>
+    <!-- end testimonial -->
+
+
+
+   
+    <!-- start blog -->
+    <section class="section blog" id="blog">
+        <!-- start container -->
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-6">
+                    <div class="text-center mb-4">
+                        <h6 class="mb-0 text-muted fs-15">部落格</h6>
+                        <h2>最新消息</h2>
+                        <p class="para-width text-muted mb-0 fs-15">有限公司是最受歡迎的企業合作形式，有限責任制度更是現代商業環境中最穩健的選擇。</p>
+                    </div>
+                </div>
+            </div>
+            <!-- end row -->
+
+            <div class="row">
+                <div class="col-lg-4 mt-4 pt-2">
+                    <div class="blog-item p-4 box-shadow">
+                        <div class="blog-image">
+                            <img src="images/blog/img-1.png" alt="" class="img-fluid">
+                            <div class="blog-image-icon bg-blue">
+                                <i class="mdi mdi-lan fs-24"></i>
+                            </div>
+                        </div>
+                        <div class="blog-content mt-5">
+                            <!-- <p class="text-muted fw-semibold mb-2">May 25, 2021</p> -->
+                            <a href="" ><h5>我們讓 UI/UX 設計變得簡單易行。</h5></a>
+                            <p class="fs-15 text-muted">探索設計趨勢與創意靈感，為您的專案注入全新活力。</p>
+                            <a href="" class="text-dark fw-semibold">了解更多 <i
+                                    class="mdi mdi-arrow-right fs-16"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 mt-4 pt-2">
+                    <div class="blog-item p-4 box-shadow">
+                        <div class="blog-image">
+                            <img src="images/blog/img-2.png" alt="" class="img-fluid">
+                            <div class="blog-image-icon bg-secondary">
+                                <i class="mdi mdi-responsive fs-24"></i>
+                            </div>
+                        </div>
+                        <div class="blog-content mt-5">
+                            <!-- <p class="text-muted fw-semibold mb-2">May 25, 2021</p> -->
+                            <a href=""><h5>輕鬆掌握當今設計趨勢。</h5></a>
+                            <p class="fs-15 text-muted">探索設計趨勢與創意靈感，為您的專案注入全新活力。</p>
+                            <a href="" class="text-dark fw-semibold">了解更多 <i
+                                    class="mdi mdi-arrow-right fs-16"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 mt-4 pt-2">
+                    <div class="blog-item p-4 box-shadow">
+                        <div class="blog-image">
+                            <img src="images/blog/img-3.png" alt="" class="img-fluid">
+                            <div class="blog-image-icon bg-primary">
+                                <i class="mdi mdi-vector-combine fs-24"></i>
+                            </div>
+                        </div>
+                        <div class="blog-content mt-5">
+                            <!-- <p class="text-muted fw-semibold mb-2">May 25, 2021</p> -->
+                            <a href=""><h5>我們精準分析客戶研究需求。</h5></a>
+                            <p class="fs-15 text-muted">探索設計趨勢與創意靈感，為您的專案注入全新活力。</p>
+                            <a href="" class="text-dark fw-semibold">了解更多 <i
+                                    class="mdi mdi-arrow-right fs-16"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- end container -->
+    </section>
+    <!-- end blog -->
+
+
+
+   <!-- start contact -->
+   <section class="contact pt-5 pb-0" id="contact">
+    <!-- start container -->
+    <div class="container">
+
+        <div class="shape-1">
+            <img src="images/testi/shape.png" alt="" class="img-fluid">
+        </div>
+
+        <div class="contact-item">
+            <div class="row align-items-center">
+                <div class="col-lg-5">
+                    <div class="contact-info">
+                        <div class="mb-4">
+                            <h3>聯絡我們</h3>
+                            <p class="text-muted mb-0">需要協助？填寫表單，開啟您的全新創意旅程。
+                            </p>
+                        </div>
+
+                        <hr>
+
+                        <div class="info-content mt-4">
+                            <h6>地址：</h6>
+                            <div class="d-flex">
+                                <div class="icon">
+                                    <i class="mdi mdi-home-outline fs-24 text-primary"></i>
+                                </div>
+                                <div class="icon-content ms-3">
+                                    <p class="mb-0 fs-15">香港九龍尖沙咀彌敦道 744 號<br>
+                                        香港</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="info-content mt-4 pt-2">
+                            <h6>電話：</h6>
+                            <div class="d-flex">
+                                <div class="icon">
+                                    <i class="mdi mdi-phone-outline fs-24 text-primary"></i>
+                                </div>
+                                <div class="icon-content ms-3">
+                                    <p class="mb-0 fs-15">(+642) 245 356 432</p>
+                                    <p class="mb-0 fs-15">(+420) 336 476 328</p>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class="info-content mt-4 pt-2">
+                            <h6>客服：</h6>
+                            <div class="d-flex">
+                                <div class="icon">
+                                    <i class="mdi mdi-email-outline fs-24 text-primary"></i>
+                                </div>
+                                <div class="icon-content ms-3">
+                                    <p class="mb-0 fs-15">hello@harold.com</p>
+                                    <p class="mb-0 fs-15">help@harold.com</p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-lg-7 ">
+                    <div class="custom-form mt-4 ">
+                        <form method="post" name="myForm" onsubmit="return validateForm()">
+
+                            <h6 class="mb-0 text-muted">一起聊聊</h6>
+                            <h3>輸入您的專案詳情</h3>
+                            <p class=" fs-15 text-muted">請告訴我們您的專案構想，我們將盡快與您聯繫，一同實現您的創意藍圖。</p>
+                            <p id="error-msg" style="opacity: 1;">
+                                <!-- <div class="alert alert-warning">*Please enter a Name*</div> -->
+                            </p>
+
+
+                            <div id="simple-msg"></div>
+                            <div class="row">
+                                <div class="col-lg-6">
+                                    <div class="form-group">
+                                        <input name="name" id="name" type="text" class="form-control contact-form"
+                                            placeholder="您的姓名">
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="form-group">
+                                        <input name="email" id="email" type="email"
+                                            class="form-control contact-form" placeholder="您的電郵">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-lg-12">
+                                    <div class="form-group mt-2">
+                                        <input type="text" class="form-control contact-form" id="subject"
+                                            placeholder="主題">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-lg-12">
+                                    <div class="form-group mt-2">
+                                        <textarea name="comments" id="comments" rows="4"
+                                            class="form-control contact-form h-auto"
+                                            placeholder="您的留言..."></textarea>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row my-2">
+                                <div class="col-lg-12 d-grid">
+                                    <input type="submit" id="submit" name="send"
+                                        class="submitBnt btn btn-rounded btn-primary" value="傳送訊息">
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="shape-2">
+            <img src="images/testi/shape-2.png" alt="" class="img-fluid">
+        </div>
+    </div>
+    <!-- end container -->
+</section>
+<!-- end contact -->
+
+    <!-- start footer -->
+    <section class=" footer">
+        <!-- start container -->
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3">
+                    <div class="mt-5">
+                        <a class=" logo text-uppercase" href="index.html">
+                            <!-- <img src="images/logo-dark.png" class="logo-light" alt="" height="32"> -->
+                            <!-- <img src="images/logo-light.png" class="logo-dark" alt="" height="28"> -->
+                        </a>
+                        <p class="fs-15 text-white-50 mt-4">我們致力於為客戶打造兼具美感與實用性的數位體驗，以專業與創意驅動每一個專案。</p>
+
+                        <div class="icon-item mt-4">
+                            <div class="d-flex">
+                                <a href="#">
+                                    <div class="social-icon facebook avatar-xs">
+                                        <i class="mdi mdi-facebook "></i>
+                                    </div>
+                                </a>
+                                <a href="#">
+                                    <div class="social-icon instagram avatar-xs">
+                                        <i class="mdi mdi-instagram "></i>
+                                    </div>
+                                </a>
+                                <a href="#">
+                                    <div class="social-icon twitter avatar-xs">
+                                        <i class="mdi mdi-twitter"></i>
+                                    </div>
+                                </a>
+                                <a href="#">
+                                    <div class="social-icon linkedin avatar-xs">
+                                        <i class="mdi mdi-linkedin"></i>
+                                    </div>
+                                </a>
+                                <a href="#">
+                                    <div class="social-icon pinterest avatar-xs">
+                                        <i class="mdi mdi-pinterest"></i>
+                                    </div>
+                                </a>
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-lg-2 mt-4">
+                    <h5 class="text-white">公司</h5>
+
+                    <ul class="footer-text list-unstyled mt-4">
+                        <li><a href="#"><i class="mdi mdi-arrow-right me-2"></i>安全與隱私</a></li>
+                        <li><a href="#"><i class="mdi mdi-arrow-right me-2"></i>支援</a></li>
+                        <li><a href="#"><i class="mdi mdi-arrow-right me-2"></i>條款與細則</a></li>
+                        <li><a href="#"><i class="mdi mdi-arrow-right me-2"></i>聯絡</a></li>
+                        <li><a href="#"><i class="mdi mdi-arrow-right me-2"></i>關於我們</a></li>
+                    </ul>
+
+                </div>
+
+                <div class="col-lg-3 mt-4">
+                    <h5 class="text-white">LinkedIn</h5>
+                    <div class="row">
+                        <div class="col-lg-10">
+                            <div class="linkedin-box mt-4">
+                                <p class="mb-0 text-white-50 fs-15 mb-2">與我們一起探索設計的無限可能。</p>
+                                <a href="#" class="fs-15">@Harold.com</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="linkedin-content d-flex align-items-center">
+                        <div class="icon">
+                            <i class="mdi mdi-linkedin text-white fs-40"></i>
+                        </div>
+                        <div class="icon-content ms-2">
+                            <a href="#" class="text-white-50">LinkedIn</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 mt-4">
+                    <h5 class="text-white">訂閱電子報</h5>
+                    <p class="mb-0 text-white-50 mt-4">訂閱電子報，隨時掌握最新動態與設計靈感。</p>
+                    <div class="input-group my-3">
+                        <input type="text" class="form-control p-3" placeholder="輸入電郵訂閱" aria-label="subscribe"
+                            aria-describedby="basic-addon2">
+                        <a href="" class="input-group-text bg-primary text-white px-4" id="basic-addon2">送出</a>
+                    </div>
+                    <p></p>
+                </div>
+            </div>
+        </div>
+        <!-- end container -->
+    </section>
+
+    <section class="bottom-footer py-4">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-6">
+                    <p class="mb-0 text-center text-muted">©
+                        <script>document.write(new Date().getFullYear())</script> Harold. 由 <a href="https://themesdesign.in/" target="_blank"
+                            class="text-muted">Themesdesign</a> 設計製作
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end footer -->
+
+
+    <!--Bootstrap Js-->
+    <script src="js/bootstrap.bundle.min.js"></script>
+
+    <!-- Slider Js -->
+    <script src="js/tiny-slider.js"></script>
+
+    <!-- conter -->
+    <script src="js/counter.init.js"></script>
+
+    <!-- App Js -->
+    <script src="js/app.js"></script>
+
+    <!-- Smooth scroll + parallax -->
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+    <script src="js/scroll-effects.js"></script>
+
+</body>
+
+</html>
